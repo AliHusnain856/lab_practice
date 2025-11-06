@@ -2,5 +2,7 @@
 
 int main()
 {
-    return 0;
+    printf("GIT.com");
+
+        return 0;
 }
